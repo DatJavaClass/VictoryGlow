@@ -26,4 +26,4 @@ https://github.com/DatJavaClass/VictoryGlow/releases/latest/download/module.json
 
 Enable it. Needs PF1e 11 or later. Item Piles is optional.
 
-Built and Vibed with AI.
+Built and Vibed with AI. [**screams in human at the overglorified Repo-Bot**]
